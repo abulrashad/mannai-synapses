@@ -1,0 +1,46 @@
+# -----------------------------
+# Frontend (React + Vite + Node)
+# -----------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.DS_Store
+
+# -----------------------------
+# Backend (Spring Boot)
+# -----------------------------
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.env
+backend/.DS_Store
+
+# -----------------------------
+# API Integration (Spring Boot)
+# -----------------------------
+api-integration/target/
+api-integration/.classpath
+api-integration/.project
+api-integration/.settings/
+api-integration/.env
+api-integration/.DS_Store
+
+# -----------------------------
+# IDE & OS files
+# -----------------------------
+.vscode/
+.idea/
+*.iml
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Misc
+# -----------------------------
+.env
